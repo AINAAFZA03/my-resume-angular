@@ -224,11 +224,40 @@ https://<yourusername>.github.io/my-resume-angular/
 
 ## What is the mistake?
 
+The original instructions used the wrong Angular build output folder, depending on the Angular version.
+
+Modern Angular (v15–v17+) outputs the production build here:
+
+dist/my-resume-angular/browser/
+
+
+But the instructions incorrectly assumed that the output folder is:
+
+dist/my-resume-angular/
+
+
+Because of this mismatch, the deployment command becomes wrong:
+
+❌ Incorrect:
+
+npx angular-cli-ghpages --dir=dist/my-resume-angular
+
+
+✔ Correct (for Angular v15–v17+):
+
+npx angular-cli-ghpages --dir=dist/my-resume-angular/browser
+
 ## GitHub Repository Link
 
 ## Live Angular Resume URL (GitHub Pages)
 
 ## Link of YouTube References (at least five references)
+
+1. https://youtu.be/3qBXWUpoPHo?si=VdDFMCFvquKH5AUi
+2. https://www.youtube.com/watch?v=LaIAH_2sFsw
+3. https://youtu.be/Q9n2mLqXFpU?si=0m_wtI4sDcBkDjYM
+4. https://youtu.be/RGOj5yH7evk?si=tpEwuwOYMYTtvImb
+5. https://youtu.be/htPYk6QxacQ?si=ZlEkIf7egfIXiabR
 
 
 
