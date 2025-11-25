@@ -1,5 +1,6 @@
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 # MyResumeAngular
 
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.0.0.
@@ -336,3 +337,6 @@ my-resume-angular :
 
 
 >>>>>>> 99293b0b8fb036bdfce7a1440ed5710936954966
+=======
+# my-resume-angular
+>>>>>>> 70f255e0beb3521e443bf60ab638a3030c768272
