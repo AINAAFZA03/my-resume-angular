@@ -1,0 +1,3 @@
+/* hobby-specific overrides */
+.hobby-grid { margin-top:12px; }
+.hobby-card h3 { color: var(--maroon-dark); margin-top:8px; }

@@ -1,0 +1,4 @@
+/* contact-specific */
+.contact-item i { font-size:22px; color:var(--maroon); margin-right:8px; }
+.contact-item div a { color: #004; text-decoration: none; }
+.contact-item div a:hover { color: var(--maroon-dark); }
