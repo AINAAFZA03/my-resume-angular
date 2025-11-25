@@ -251,6 +251,10 @@ npx angular-cli-ghpages --dir=dist/my-resume-angular/browser
 
 ## Live Angular Resume URL (GitHub Pages)
 
+my-resume-site : https://ainaafza03.github.io/my-resume-site/
+
+my-resume-angular : 
+
 ## Link of YouTube References (at least five references)
 
 1. https://youtu.be/3qBXWUpoPHo?si=VdDFMCFvquKH5AUi
